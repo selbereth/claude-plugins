@@ -14,12 +14,12 @@
       "description": "Turn the main thread into an orchestrator that delegates work to sub-agents."
     },
     {
-      "name": "vault-handoff",
+      "name": "vault-tools",
       "source": {
         "source": "github",
-        "repo": "selbereth/vault-handoff-skill"
+        "repo": "selbereth/vault-tools"
       },
-      "description": "End-of-session handoff to a Basic Memory vault: daily log, project status, questions, todos and decisions."
+      "description": "Vault end-of-session handoff and weekly vault lint for a Basic Memory vault."
     }
   ]
 }

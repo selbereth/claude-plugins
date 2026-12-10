@@ -9,6 +9,6 @@ Add the marketplace once:
 | Plugin | Install |
 |---|---|
 | orchestrator | `/plugin install orchestrator@selbereth` |
-| vault-handoff | `/plugin install vault-handoff@selbereth` |
+| vault-tools | `/plugin install vault-tools@selbereth` |
 
 To add a plugin, add an entry to `.claude-plugin/marketplace.json`.
