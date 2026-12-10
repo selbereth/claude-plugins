@@ -1,0 +1,25 @@
+{
+  "name": "selbereth",
+  "owner": {
+    "name": "selbereth"
+  },
+  "description": "Claude plugins by selbereth",
+  "plugins": [
+    {
+      "name": "orchestrator",
+      "source": {
+        "source": "github",
+        "repo": "selbereth/orchestrator-skill"
+      },
+      "description": "Turn the main thread into an orchestrator that delegates work to sub-agents."
+    },
+    {
+      "name": "vault-handoff",
+      "source": {
+        "source": "github",
+        "repo": "selbereth/vault-handoff-skill"
+      },
+      "description": "End-of-session handoff to a Basic Memory vault: daily log, project status, questions, todos and decisions."
+    }
+  ]
+}
