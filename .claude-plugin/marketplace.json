@@ -29,7 +29,7 @@
         "path": "plugin/shelf"
       },
       "description": "Connector and skill for Shelf, a self-hosted notes server: read, search and write notes over MCP.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }
