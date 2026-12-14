@@ -20,6 +20,12 @@
         "repo": "selbereth/vault-tools"
       },
       "description": "Vault tools for a Basic Memory vault: end-of-session handoff, vault lint and shared mail check."
+    },
+    {
+      "name": "shelf",
+      "source": "./plugins/shelf",
+      "description": "Connector and skill for Shelf, a self-hosted notes server: read, search and write notes over MCP.",
+      "version": "0.1.0"
     }
   ]
 }
