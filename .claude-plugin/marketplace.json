@@ -28,8 +28,8 @@
         "url": "https://github.com/selbereth/shelf.git",
         "path": "plugin/shelf"
       },
-      "description": "Connector and skill for Shelf, a self-hosted notes server: read, search and write notes over MCP.",
-      "version": "0.1.1"
+      "description": "Connector and skill for Shelf, a self-hosted notes server: read, search and write notes over MCP, plus user admin and access requests.",
+      "version": "0.2.0"
     }
   ]
 }
