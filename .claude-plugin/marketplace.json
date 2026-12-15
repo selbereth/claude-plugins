@@ -30,6 +30,11 @@
       },
       "description": "Connector and skill for Shelf, a self-hosted notes server: read, search and write notes over MCP, plus user admin and access requests.",
       "version": "0.2.0"
+    },
+    {
+      "name": "plugin-tools",
+      "source": "./plugins/plugin-tools",
+      "description": "Update all marketplaces and installed plugins, then say what changed and what to reload."
     }
   ]
 }

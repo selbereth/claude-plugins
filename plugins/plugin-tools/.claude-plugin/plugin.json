@@ -1,0 +1,10 @@
+{
+  "name": "plugin-tools",
+  "description": "Update all marketplaces and installed plugins, then say what changed.",
+  "author": {
+    "name": "selbereth"
+  },
+  "skills": [
+    "./skills/update-plugins"
+  ]
+}
